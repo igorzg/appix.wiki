@@ -9,6 +9,8 @@
 3. Has a dependency injection
 4. Built on top of ES6
 
+
+[Documentation wiki](https://github.com/igorzg/appix/wiki)
  
 **Hello world example in appix**  
 - **npm install appix**
@@ -48,15 +50,15 @@ let router = init.getComponent('appix/router');
 router.add([
     {
         url: '/',
-        route: 'app/Index'
+        route: 'home/Index'
     },
     {
         url: '/goto301',
-        route: 'app/Redirect301'
+        route: 'home/Redirect301'
     },
     {
         url: '/goto',
-        route: 'app/Redirect'
+        route: 'home/Redirect'
     },
     {
         url: '/favicon.ico',
