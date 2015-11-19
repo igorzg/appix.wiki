@@ -77,3 +77,4 @@ Return module with mocked objects
 | --- | --- |
 | file | <code>String</code> | 
 | mocks | <code>Object</code> | 
+
