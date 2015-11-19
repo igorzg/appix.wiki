@@ -1,5 +1,7 @@
+<a name="Request"></a>
 ## Request
 **Kind**: global class  
+**Access:** protected  
 **Since**: 1.0.0  
 **License**: Mit Licence 2015  
 
@@ -30,7 +32,9 @@
 
 <a name="new_Request_new"></a>
 ### new Request(bootstrap, request, url)
-This class is responsible for processing request
+This class is responsible for processing request.
+Developer don't have access to request class itself, instead of it,
+API is provided to developer in order to manipulate with request
 
 
 | Param | Type | Description |
