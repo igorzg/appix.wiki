@@ -1,3 +1,4 @@
+<a name="Filter"></a>
 ## Filter
 **Kind**: global class  
 **Since**: 1.0.0  
